@@ -1,0 +1,20 @@
+# Qt build files
+release/
+debug/
+build/
+
+Makefile*
+.qmake.stash
+*.pro.user
+*.pro.user.*
+
+# Generated files
+messages.txt
+password.txt
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
