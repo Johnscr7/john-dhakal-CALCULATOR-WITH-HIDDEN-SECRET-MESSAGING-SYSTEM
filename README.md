@@ -1,5 +1,7 @@
 # 🔐 Calculator with Hidden Secret Messaging System
 
+"Note:Readme file was generated using ai .I dont deny it."
+
 A Qt Widgets application developed in **C++** that functions as a standard calculator while secretly providing access to a password-protected messaging system through a hidden activation sequence.
 
 ---
